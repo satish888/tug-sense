@@ -7,6 +7,8 @@ type: software
 authors:
   - family-names: Namballa
     given-names: Satish
+    orcid: "https://orcid.org/0009-0003-5612-8281"
+    affiliation: "Walmart Global Tech"
 repository-code: "https://github.com/satish888/tug-sense"
 keywords:
   - timed up and go

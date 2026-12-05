@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "tug-sense: Timed Up and Go scoring from smartphone inertial sensors"
+version: 0.1.0
+license: Apache-2.0
+type: software
+authors:
+  - family-names: Namballa
+    given-names: Satish
+repository-code: "https://github.com/satish888/tug-sense"
+keywords:
+  - timed up and go
+  - fall risk
+  - inertial measurement unit
+  - smartphone sensing
+  - older adults
+  - digital health

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tug-sense"
+version = "0.1.0"
+description = "Score the Timed Up and Go (TUG) fall-risk test from a smartphone IMU. Research prototype."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Satish Namballa" }]
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.24", "scipy>=1.11", "pandas>=2.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+tug-sense = "tug_sense.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

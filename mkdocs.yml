@@ -1,0 +1,42 @@
+site_name: tug-sense
+site_description: Segment and time the Timed Up and Go (TUG) test from a smartphone or waist-worn IMU
+site_url: https://satish888.github.io/tug-sense/
+repo_url: https://github.com/satish888/tug-sense
+repo_name: satish888/tug-sense
+edit_uri: edit/main/docs/
+copyright: Apache License 2.0. Research prototype, not a medical device.
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - content.code.copy
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+nav:
+  - Home: index.md
+  - Install: install.md
+  - Record a trial: recording.md
+  - Usage: usage.md
+  - How it works: method.md
+  - Validation status: validation.md
+  - Cite tug-sense: citing.md
+  - Used by: used-by.md
+  - Contributing: contributing.md
+  - Changelog: changelog.md
+
+markdown_extensions:
+  - admonition
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - tables
+  - toc:
+      permalink: true

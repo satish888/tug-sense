@@ -4,16 +4,54 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "tug-sense"
-version = "0.1.0"
-description = "Score the Timed Up and Go (TUG) fall-risk test from a smartphone IMU. Research prototype."
+version = "0.1.1"
+description = "Segment and time the Timed Up and Go (TUG) mobility test from a smartphone or waist-worn IMU. Research prototype, not a medical device."
 readme = "README.md"
-license = { text = "Apache-2.0" }
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 authors = [{ name = "Satish Namballa" }]
 requires-python = ">=3.10"
 dependencies = ["numpy>=1.24", "scipy>=1.11", "pandas>=2.0"]
+keywords = [
+    "timed up and go",
+    "TUG",
+    "iTUG",
+    "inertial measurement unit",
+    "IMU",
+    "smartphone sensing",
+    "gait",
+    "mobility",
+    "fall risk",
+    "digital health",
+    "rehabilitation",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Healthcare Industry",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[project.urls]
+Homepage = "https://github.com/satish888/tug-sense"
+Documentation = "https://satish888.github.io/tug-sense/"
+Source = "https://github.com/satish888/tug-sense"
+Issues = "https://github.com/satish888/tug-sense/issues"
+Changelog = "https://github.com/satish888/tug-sense/blob/main/CHANGELOG.md"
+Citation = "https://doi.org/10.5281/zenodo.24860967"
 
 [project.optional-dependencies]
-dev = ["pytest>=7"]
+dev = ["pytest>=7", "build>=1", "twine>=5"]
+docs = ["mkdocs>=1.6,<2", "mkdocs-material>=9.5,<10"]
+metrics = ["requests>=2.31"]
 
 [project.scripts]
 tug-sense = "tug_sense.cli:main"

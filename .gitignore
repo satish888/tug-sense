@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Copied into docs/ at build time
+docs/changelog.md
+docs/contributing.md

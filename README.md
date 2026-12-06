@@ -1,5 +1,11 @@
 # tug-sense
 
+[![tests](https://github.com/satish888/tug-sense/actions/workflows/tests.yml/badge.svg)](https://github.com/satish888/tug-sense/actions/workflows/tests.yml)
+[![PyPI](https://img.shields.io/pypi/v/tug-sense.svg)](https://pypi.org/project/tug-sense/)
+[![Python](https://img.shields.io/pypi/pyversions/tug-sense.svg)](https://pypi.org/project/tug-sense/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24860967.svg)](https://doi.org/10.5281/zenodo.24860967)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
+
 Score the Timed Up and Go (TUG) fall-risk test from the motion sensors in an ordinary smartphone.
 
 The TUG test is part of the CDC's STEADI falls-prevention toolkit: a person stands up from a chair, walks 3 meters, turns, walks back and sits down. A time of 12 seconds or more suggests a higher risk of falling. Clinics usually time it with a stopwatch, which gives one number and nothing about how the person moved.
@@ -26,8 +32,10 @@ The method does not care how the phone is held, as long as it is worn at the wai
 ## Install
 
 ```bash
-pip install -e ".[dev]"
+pip install tug-sense
 ```
+
+Or from source: `pip install -e ".[dev]"`. Full documentation: [satish888.github.io/tug-sense](https://satish888.github.io/tug-sense/).
 
 ## Use
 
@@ -81,9 +89,25 @@ The tests use synthetic recordings with known phase times. They check that the p
 - [ ] Add confidence estimates, so a poor recording is flagged instead of scored
 - [ ] Clinical pilot with a physical therapy partner, under IRB approval
 
-## Citation
+## Validation status
 
-If you use this software, please cite it using the metadata in [CITATION.cff](CITATION.cff).
+tug-sense has not yet been validated on recordings from people; see [Validation status](https://satish888.github.io/tug-sense/validation/). A validation study on public, video-annotated datasets is in progress.
+
+## Cite this
+
+If you use tug-sense in research, please cite it:
+
+> Namballa, S. tug-sense: Timed Up and Go scoring from smartphone inertial sensors (version 0.1.1). Zenodo. https://doi.org/10.5281/zenodo.24860967
+
+BibTeX and other formats are in [CITATION.cff](CITATION.cff), or use GitHub's "Cite this repository" button.
+
+## Used by
+
+No projects are listed yet. If you use tug-sense in a study, course, or lab, please [tell us how](https://github.com/satish888/tug-sense/issues/new?template=usage-report.yml) and whether we may list you here.
+
+## Contributing
+
+Issues, questions, and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

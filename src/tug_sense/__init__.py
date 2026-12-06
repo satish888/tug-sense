@@ -8,4 +8,4 @@ from .analyze import TugResult, analyze
 from .synthetic import simulate_tug
 
 __all__ = ["load_csv", "load_phyphox", "analyze", "TugResult", "simulate_tug"]
-__version__ = "0.1.0"
+__version__ = "0.1.1"

@@ -1,0 +1,51 @@
+name: Usage report
+description: Tell us how you use tug-sense
+title: "[Usage] "
+labels: ["usage-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for telling us how you use tug-sense. Please do not include any information that could identify a participant or patient.
+  - type: input
+    id: who
+    attributes:
+      label: Your role and organization (optional)
+      placeholder: e.g., PhD student, gait lab at ...
+  - type: dropdown
+    id: setting
+    attributes:
+      label: Setting
+      options:
+        - Research study
+        - Teaching or coursework
+        - Clinical pilot (research use only)
+        - Personal or exploratory
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: how
+    attributes:
+      label: How do you use tug-sense?
+      description: Device and placement, population, number of recordings, what you measure.
+    validations:
+      required: true
+  - type: textarea
+    id: issues
+    attributes:
+      label: What worked well, and what did not?
+  - type: dropdown
+    id: listing
+    attributes:
+      label: May we list your project on the "Used by" page?
+      options:
+        - "Yes"
+        - "No"
+        - "Ask me first"
+    validations:
+      required: true
+  - type: input
+    id: paper
+    attributes:
+      label: Publication or preprint that uses tug-sense (optional)
